@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171a45"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SMS">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">
+<title>Tuition fees • SMS</title>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&family=Battambang:wght@400;700&family=Moul&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="layout">
+<aside class="side" id="side"></aside>
+<main>
+  <div class="top"><strong id="who"></strong><div class="tools"><button class="btn ghost sm" id="signout" type="button">ចាកចេញ • Sign out</button></div></div>
+<div class="stats"><div class="card stat green"><b id="fTotal">0</b><span>ប្រមូលបានក្នុងខែ • Collected this month</span></div><div class="card stat teal"><b id="fPaid">0</b><span>សិស្សបានបង់ • Students paid</span></div><div class="card stat rose"><b id="fUnpaid">0</b><span>សិស្សមិនទាន់បង់ • Not paid yet</span></div></div>
+<div class="card"><div class="head"><h2>ការបង់ថ្លៃសិក្សា • Tuition payments</h2><button class="btn" id="addBtn" type="button">+ កត់ត្រាការបង់ • Record payment</button></div>
+<div class="toolbar"><label for="fMonth">ខែ • Month</label><input id="fMonth" type="month"><select id="fClass"></select><button class="btn ghost" id="exportBtn" type="button">ទាញចេញ Excel • Export Excel</button><button class="btn" id="importBtn" type="button">នាំចូល Excel • Import Excel</button><button class="btn ghost" id="templateBtn" type="button">ទាញគំរូ • Template</button><input type="file" id="importFile" accept=".xlsx,.csv" hidden></div><div class="tablewrap"><table><thead><tr><th>វិក្កយបត្រ • Receipt</th><th>សិស្ស • Student</th><th>ថ្នាក់ • Class</th><th>ចំនួន • Amount</th><th>វិធី • Method</th><th>កាលបរិច្ឆេទ • Date</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div>
+<div class="card"><h2 style="margin-top:0">សិស្សមិនទាន់បង់ក្នុងខែនេះ • Not paid this month</h2><div class="tablewrap"><table><thead><tr><th>សិស្ស • Student</th><th>ថ្នាក់ • Class</th><th></th></tr></thead><tbody id="unpaid"></tbody></table></div></div>
+</main></div>
+<script src="exceljs.min.js"></script>
+<script src="app.js"></script>
+<script src="features.js"></script>
+<script>initFees();</script>
+</body></html>

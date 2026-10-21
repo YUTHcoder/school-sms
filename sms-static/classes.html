@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171a45"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SMS">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">
+<title>Classes • SMS</title>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="layout">
+<aside class="side" id="side"></aside>
+<main>
+  <div class="top"><strong id="who"></strong><div class="tools"><button class="btn ghost sm" id="signout" type="button">ចាកចេញ • Sign out</button></div></div>
+<div class="card"><div class="head"><h2>ថ្នាក់ • Classes</h2><button class="btn" id="addClass" type="button">+ បន្ថែមថ្នាក់ • Add class</button></div>
+<div class="toolbar"><button class="btn ghost" id="expC" type="button">ទាញចេញ Excel • Export Excel</button><button class="btn" id="impC" type="button">នាំចូល Excel • Import Excel</button><button class="btn ghost" id="tplC" type="button">ទាញគំរូ • Template</button><input type="file" id="fileC" accept=".xlsx,.csv" hidden></div><div class="tablewrap"><table><thead><tr><th>ថ្នាក់ • Class</th><th>កម្រិត • Grade</th><th>បន្ទប់ • Room</th><th>គ្រូទទួលបន្ទុក • Homeroom teacher</th><th>សិស្ស • Students</th><th></th></tr></thead><tbody id="rowsC"></tbody></table></div></div>
+<div class="card"><div class="head"><h2>បន្ទប់ • Rooms</h2><button class="btn" id="addRoom" type="button">+ បន្ថែមបន្ទប់ • Add room</button></div>
+<div class="toolbar"><button class="btn ghost" id="expR" type="button">ទាញចេញ Excel • Export Excel</button><button class="btn" id="impR" type="button">នាំចូល Excel • Import Excel</button><button class="btn ghost" id="tplR" type="button">ទាញគំរូ • Template</button><input type="file" id="fileR" accept=".xlsx,.csv" hidden></div><div class="tablewrap"><table><thead><tr><th>បន្ទប់ • Room</th><th>អគារ • Building</th><th>ចំណុះ • Capacity</th><th>ថ្នាក់ប្រើប្រាស់ • Used by</th><th></th></tr></thead><tbody id="rowsR"></tbody></table></div></div>
+</main></div>
+<script src="exceljs.min.js"></script>
+<script src="app.js"></script>
+<script>initClasses();</script>
+</body></html>

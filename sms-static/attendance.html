@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171a45"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SMS">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">
+<title>Attendance • SMS</title>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="layout">
+<aside class="side" id="side"></aside>
+<main>
+  <div class="top"><strong id="who"></strong><div class="tools"><button class="btn ghost sm" id="signout" type="button">ចាកចេញ • Sign out</button></div></div>
+<div class="stats"><div class="card stat green"><b id="cPresent">0</b><span>មានវត្តមាន • Present</span></div><div class="card stat amber"><b id="cLate">0</b><span>យឺត • Late</span></div><div class="card stat rose"><b id="cAbsent">0</b><span>អវត្តមាន • Absent</span></div></div>
+<div class="card"><div class="head"><h2>វត្តមាន • Attendance</h2></div>
+<div class="toolbar"><label for="date">កាលបរិច្ឆេទ • Date</label><input id="date" type="date"><select id="fClass"></select><button class="btn" id="saveBtn" type="button">រក្សាទុក • Save</button><button class="btn ghost" id="allPresent" type="button">ទាំងអស់មានវត្តមាន • All present</button><button class="btn ghost" id="exportBtn" type="button">ទាញចេញ Excel • Export Excel</button><button class="btn ghost" id="printBtn" type="button">បោះពុម្ព • Print</button><span id="saved" hidden role="status" style="color:#15803d;font-weight:600">✓ បានរក្សាទុក • Saved</span></div><div class="tablewrap"><table><thead><tr><th>ឈ្មោះ • Name</th><th>ថ្នាក់ • Class</th><th>ស្ថានភាព • Status</th></tr></thead><tbody id="rows"></tbody></table></div></div>
+</main></div>
+<script src="exceljs.min.js"></script>
+<script src="app.js"></script>
+<script>initAttendance();</script>
+</body></html>

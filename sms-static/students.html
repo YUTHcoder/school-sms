@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171a45"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SMS">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">
+<title>Students • SMS</title>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="layout">
+<aside class="side" id="side"></aside>
+<main>
+  <div class="top"><strong id="who"></strong><div class="tools"><button class="btn ghost sm" id="signout" type="button">ចាកចេញ • Sign out</button></div></div>
+<div class="card"><div class="head"><h2>បញ្ជីសិស្ស • Students</h2><button class="btn" id="addBtn" type="button">+ បន្ថែមសិស្ស • Add student</button></div>
+<div class="toolbar"><input id="q" type="search" placeholder="ស្វែងរក • Search"><select id="fClass"></select><button class="btn ghost" id="exportBtn" type="button">ទាញចេញ Excel • Export Excel</button><button class="btn" id="importBtn" type="button">នាំចូល Excel • Import Excel</button><button class="btn ghost" id="templateBtn" type="button">ទាញគំរូ • Template</button><input type="file" id="importFile" accept=".xlsx,.csv" hidden><button class="btn ghost" id="printBtn" type="button">បោះពុម្ព • Print</button></div><div class="tablewrap"><table><thead><tr><th>ឈ្មោះ • Name</th><th>ភេទ • Gender</th><th>ថ្នាក់ • Class</th><th>កម្រិត • Grade</th><th>បន្ទប់ • Room</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div>
+</main></div>
+<script src="exceljs.min.js"></script>
+<script src="app.js"></script>
+<script>initStudents();</script>
+</body></html>

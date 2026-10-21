@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171a45"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SMS">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">
+<title>ចូលប្រើប្រព័ន្ធ • Sign in</title>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body class="login">
+<form id="loginForm">
+  <h1 style="margin:0 0 4px;font-size:22px">ចូលប្រើប្រព័ន្ធ • Sign in</h1>
+  <div class="muted" style="font-size:14px">School Management System</div>
+  <label for="email">អ៊ីមែល • Email</label>
+  <input id="email" type="email" required autofocus>
+  <label for="password">ពាក្យសម្ងាត់ • Password</label>
+  <input id="password" type="password" required>
+  <div id="err" class="err" hidden>Email or password is incorrect.</div>
+  <button class="btn wide" type="submit">ចូលប្រើប្រព័ន្ធ • Sign in</button>
+  <div class="hint">Demo: admin@sms.test / Password123!</div>
+</form>
+<script src="app.js"></script>
+<script>initLogin();</script>
+</body></html>

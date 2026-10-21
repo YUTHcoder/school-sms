@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="km"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#171a45"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="SMS">
+<link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icons/apple-touch-icon.png"><link rel="icon" href="icons/icon-192.png">
+<title>Events • SMS</title>
+<link href="https://fonts.googleapis.com/css2?family=Kantumruy+Pro:wght@400;600;700&family=Battambang:wght@400;700&family=Moul&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head>
+<body><div class="layout">
+<aside class="side" id="side"></aside>
+<main>
+  <div class="top"><strong id="who"></strong><div class="tools"><button class="btn ghost sm" id="signout" type="button">ចាកចេញ • Sign out</button></div></div>
+<div class="split">
+<div class="card"><div class="head"><div class="toolbar" style="margin:0"><button class="btn ghost sm" id="prev" type="button">‹</button><h2 id="monthTitle"></h2><button class="btn ghost sm" id="next" type="button">›</button><button class="btn ghost sm" id="todayBtn" type="button">ថ្ងៃនេះ • Today</button></div>
+<button class="btn" id="addBtn" type="button">+ បន្ថែមព្រឹត្តិការណ៍ • Add event</button></div><div id="cal"></div>
+<p class="muted"><span class="chip c3">●</span> ព្រឹត្តិការណ៍ • Event <span class="chip c4">●</span> ថ្ងៃឈប់ • Holiday <span class="chip c5">●</span> ប្រឡង • Exam — ចុចលើថ្ងៃដើម្បីបន្ថែម • click a day to add</p></div>
+<div class="card"><h2 style="margin-top:0">ព្រឹត្តិការណ៍ក្នុងខែ • Events this month</h2><div class="tablewrap"><table><thead><tr><th>ថ្ងៃ • Date</th><th>ចំណងជើង • Title</th><th>ប្រភេទ • Type</th><th>កំណត់ • Note</th><th></th></tr></thead><tbody id="rows"></tbody></table></div></div></div>
+</main></div>
+<script src="app.js"></script>
+<script src="features.js"></script>
+<script>initEvents();</script>
+</body></html>
